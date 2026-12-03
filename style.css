@@ -1,0 +1,493 @@
+
+/* ================================
+   CATPPUCCIN MOCHA
+================================ */
+
+:root {
+  color-scheme: dark;
+
+  --bg: #1e1e2e;
+  --surface: #313244;
+  --surface-hover: #45475a;
+  --text: #cdd6f4;
+  --muted: #a6adc8;
+  --accent: #cba6f7;
+  --border: #45475a;
+
+  --shadow: rgba(0, 0, 0, 0.25);
+}
+
+/* ================================
+   CATPPUCCIN LATTE
+================================ */
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #eff1f5;
+  --surface: #e6e9ef;
+  --surface-hover: #ccd0da;
+  --text: #4c4f69;
+  --muted: #6c6f85;
+  --accent: #8839ef;
+  --border: #bcc0cc;
+
+  --shadow: rgba(76, 79, 105, 0.12);
+}
+
+/* ================================
+   GLOBAL
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 120px;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+/* ================================
+   NAVBAR
+================================ */
+
+.navbar {
+  position: fixed;
+  z-index: 1000;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: min(900px, calc(100% - 40px));
+  min-height: 70px;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+
+  padding: 12px 20px;
+
+  background: color-mix(in srgb, var(--surface) 85%, transparent);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  box-shadow: 0 8px 30px var(--shadow);
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* ================================
+   THEME TOGGLE
+================================ */
+
+.theme-toggle {
+  justify-self: start;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  background: var(--bg);
+  color: var(--text);
+
+  font-size: 20px;
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--surface-hover);
+  transform: rotate(15deg);
+}
+
+/* ================================
+   CENTER NAVIGATION
+================================ */
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  list-style: none;
+}
+
+.nav-links a {
+  display: block;
+  padding: 12px 14px;
+
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13px;
+
+  border-radius: 10px;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--text);
+  background: var(--surface-hover);
+}
+
+/* ================================
+   RIGHT SIDE LINKS
+================================ */
+
+.external-links {
+  justify-self: end;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.external-links a {
+  padding: 10px 12px;
+
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13px;
+
+  border-radius: 10px;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.external-links a:hover {
+  color: var(--text);
+  background: var(--surface-hover);
+}
+
+/* ================================
+   MAIN CONTENT
+================================ */
+
+main {
+  width: 100%;
+  padding: 120px 24px 60px;
+}
+
+section {
+  min-height: 85vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 0;
+}
+
+/* ================================
+   CONTENT CARD
+================================ */
+
+.content-card {
+  position: relative;
+
+  width: min(750px, 100%);
+  padding: 55px;
+
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  box-shadow:
+    0 12px 40px var(--shadow),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card-label {
+  display: inline-block;
+  margin-bottom: 22px;
+
+  color: var(--accent);
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.content-card h1 {
+  margin-bottom: 20px;
+
+  color: var(--text);
+
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.2;
+}
+
+.content-card p {
+  max-width: 550px;
+  margin-bottom: 30px;
+
+  color: var(--muted);
+
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* ================================
+   CARD LINK
+================================ */
+
+.card-links a {
+  display: inline-block;
+
+  padding: 13px 20px;
+
+  background: var(--accent);
+  color: var(--bg);
+
+  border-radius: 10px;
+
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.card-links a:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 700px) {
+  .navbar {
+    width: calc(100% - 24px);
+    padding: 10px;
+    grid-template-columns: auto 1fr auto;
+    gap: 8px;
+  }
+
+  .nav-links {
+    gap: 2px;
+  }
+
+  .nav-links a {
+    padding: 10px 7px;
+    font-size: 11px;
+  }
+
+  .external-links {
+    gap: 2px;
+  }
+
+  .external-links a {
+    padding: 9px 7px;
+    font-size: 11px;
+  }
+
+  .theme-toggle {
+    width: 36px;
+    height: 36px;
+  }
+
+  .content-card {
+    padding: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    grid-template-columns: auto 1fr;
+  }
+
+  .nav-links {
+    justify-content: flex-end;
+  }
+
+  .external-links {
+    display: none;
+  }
+
+  .content-card {
+    padding: 26px;
+  }
+}
+
+
+
+/* Installation section */
+
+.content-card h2 {
+  color: var(--text);
+  font-size: 1.5rem;
+  margin: 35px 0 15px;
+}
+
+.content-card h3 {
+  color: var(--accent);
+  font-size: 1rem;
+  margin: 25px 0 12px;
+}
+
+.command-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  margin: 18px 0 25px;
+  padding: 16px 18px;
+
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.command-box code {
+  color: var(--accent);
+  font-family: monospace;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.copy-button {
+  flex-shrink: 0;
+  padding: 8px 13px;
+
+  background: var(--surface-hover);
+  color: var(--text);
+
+  border: 1px solid var(--border);
+  border-radius: 8px;
+
+  cursor: pointer;
+  font-size: 12px;
+
+  transition: background 0.2s ease;
+}
+
+.copy-button:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.notice {
+  margin-top: 30px;
+  padding: 18px;
+
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+}
+
+.notice strong {
+  color: var(--accent);
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px auto 0;
+  max-width: 380px;
+}
+
+.social-card {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px 16px;
+
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  color: var(--text);
+  text-decoration: none;
+
+  transition: 0.25s ease;
+}
+
+.social-card i {
+  font-size: 20px;
+  color: var(--accent);
+}
+
+.social-card h3 {
+  font-size: 13px;
+  margin: 0;
+}
+
+.social-card span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.social-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+
+.external-links {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.external-links a {
+  color: var(--muted);
+  font-size: 23px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.external-links a:hover {
+  color: var(--accent);
+  transform: translateY(-3px);
+}

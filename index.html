@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Set-Wall</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch theme">
+        <span id="theme-icon">☀</span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#installation">Installation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="external-links">
+
+        <a href="https://github.com/JoeDev37/set-wall" target="_blank" rel="noopener noreferrer"
+          aria-label="Set Wall on GitHub" title="GitHub">
+
+          <i class="fa-brands fa-github"></i>
+
+        </a>
+
+        <a href="https://www.npmjs.com/package/set-wall" target="_blank" rel="noopener noreferrer"
+          aria-label="Set Wall on npm" title="npm">
+
+          <i class="fa-brands fa-npm"></i>
+
+        </a>
+
+      </div>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home">
+      <div class="content-card">
+        <span class="card-label">WELCOME TO SET-WALL</span>
+
+        <!-- <h1>Your desktop, your way.</h1> -->
+
+        <p>
+          <strong>Set-Wall</strong> is a simple, interactive and lightweight wallpaper manager
+          for Linux users. It's built to make managing your desktop wallpaper
+          a lot easier while keeping everything clean and straightforward.
+        </p>
+
+        <h4>Why should you use it?</h4>
+
+        <br>
+
+        <ul>
+
+          <li>
+            <p>
+              <strong>It's easy to use.</strong> No complicated commands or unnecessary steps.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <strong>No need to mess with your config files.</strong> Change your wallpaper without having to dig
+              through your desktop configuration.
+            </p>
+          </li>
+
+          <li>
+            <p>
+              <strong>Keeps things simple.</strong> Just a straightforward way to manage your desktop wallpaper.
+            </p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+
+    <section id="installation">
+      <div class="content-card">
+
+        <span class="card-label">Installation</span>
+        <!-- <h1>Installation</h1> -->
+
+        <p>
+          Before using <strong>Set-Wall</strong>, you'll need to have
+          <strong>swaybg</strong> installed as your wallpaper utility.
+          Once you have that, you can install Set Wall using npm.
+        </p>
+
+        <div class="command-box">
+          <code>npm install -g set-wall</code>
+          <button class="copy-button" data-copy="npm install -g set-wall">
+            Copy
+          </button>
+        </div>
+
+        <h2>Usage</h2>
+
+        <p>
+          There are two ways to use Set-Wall. Choose whichever works
+          best for you.
+        </p>
+
+        <h3>Method 1: Give it a folder</h3>
+
+        <p>
+          Run <strong>set-wall</strong> in your terminal, then provide
+          the path to your images or wallpapers folder.
+        </p>
+
+        <div class="command-box">
+          <code>set-wall</code>
+          <button class="copy-button" data-copy="set-wall">
+            Copy
+          </button>
+        </div>
+
+        <h3>Method 2: Run it from your wallpaper folder</h3>
+
+        <p>
+          Alternatively, navigate to your images or wallpapers folder
+          in the terminal and run <strong>set-wall</strong>. Then choose
+          the image you want.
+        </p>
+
+        <div class="command-box">
+          <code>set-wall</code>
+          <button class="copy-button" data-copy="set-wall">
+            Copy
+          </button>
+        </div>
+
+        <p class="notice">
+          <strong>Let Set-Wall surprise you!</strong>
+          You can also let it choose an image for you using the random method.
+        </p>
+
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="content-card">
+
+        <span class="card-label">CONTACT</span>
+        <h2>Find me online.</h2>
+
+        <br>
+
+        <p>
+          Have something to say? Feel free to find me on social media. I promise I'm friendlier than my follower count
+          suggests. lol.
+        </p>
+
+        <div class="social-links">
+
+          <a href="https://www.instagram.com/joedev_3_7/" class="social-card" target="_blank" rel="noopener noreferrer">
+
+            <i class="fa-brands fa-instagram"></i>
+            <!-- <h3>Instagram</h3> -->
+            <span>@joedev_3_7</span>
+
+          </a>
+
+          <a href="https://x.com/JoeDev_3_7" class="social-card" target="_blank" rel="noopener noreferrer">
+
+            <i class="fa-brands fa-x-twitter"></i>
+            <!-- <h3>X (Twitter)</h3> -->
+            <span>@JoeDev_3_7</span>
+
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="main.js"></script>
+
+</body>
+
+</html>
